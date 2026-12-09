@@ -3,19 +3,106 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>SAINT Demo | Nova AI</title>
+  <title>SAINT Offline Sandbox | Nova AI</title>
   <link rel="stylesheet" href="/assets/css/style.css" />
   <style>
-    html, body { margin: 0; height: 100%; background: #070A0F; color: #fff; }
-    .demo-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; gap: 12px; }
-    .demo-frame { width: 100%; height: calc(100vh - 56px); border: 0; display: block; }
+    body { margin: 0; background: #070A0F; color: #eef2f7; font-family: Inter, system-ui, sans-serif; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 20px 16px 48px; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .card { background: #0f1520; border: 1px solid #222c3d; border-radius: 14px; padding: 16px; margin-bottom: 14px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    button, select { background: #182233; color: #fff; border: 1px solid #30415d; border-radius: 10px; padding: 10px 12px; font-size: 14px; }
+    button.primary { background: #2563eb; border-color: #2563eb; font-weight: 600; }
+    button.warn { background: #991b1b; border-color: #b91c1c; }
+    .pill { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; background: #1e293b; }
+    .log { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 8px; }
+    .log li { background: #090d14; border: 1px solid #1d2636; border-radius: 10px; padding: 10px 12px; font-size: 13px; }
+    .muted { color: #94a3b8; font-size: 13px; }
   </style>
 </head>
 <body>
-  <div class="demo-bar">
-    <a href="/">← Nova AI</a>
-    <span>SAINT Interactive Sandbox</span>
+  <div class="wrap">
+    <div class="top">
+      <a href="/">← Nova AI</a>
+      <span class="pill" id="net">Mode: Offline (local)</span>
+    </div>
+
+    <div class="card">
+      <h1 style="margin:0 0 6px;font-size:24px;">SAINT 5-Stage Loop Sandbox</h1>
+      <p class="muted" style="margin:0;">Browser simulation of local policy gating, bounded action, human override, and local history. No cloud call required.</p>
+      <div class="row">
+        <button id="toggleNet" type="button">Switch to Intermittent Link</button>
+        <select id="env" aria-label="Environment">
+          <option value="care">Care facility · 03:00</option>
+          <option value="clinic">Rural clinic · load-shedding</option>
+          <option value="energy">Site battery · low reserve</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="card">
+      <strong>1–4. Trigger local event</strong>
+      <div class="row">
+        <button class="primary" type="button" data-ev="routine">Routine check (94%)</button>
+        <button class="primary" type="button" data-ev="anomaly">Anomaly spike (81%)</button>
+        <button type="button" data-ev="uncertain">Low-confidence signal (48%)</button>
+        <button class="warn" type="button" id="override">Human override: Hold</button>
+      </div>
+      <p id="decision" style="margin:12px 0 0;">Pick an event to inspect local verification and bounded response.</p>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <strong>5. Local event record</strong>
+        <button type="button" id="clear">Clear</button>
+      </div>
+      <ul class="log" id="log"></ul>
+    </div>
   </div>
-  <iframe class="demo-frame" src="https://saint-home.onhercules.app/" title="SAINT Interactive Sandbox"></iframe>
+
+  <script>
+    const KEY = 'saint_sandbox_v1';
+    let offline = true, hold = false;
+    const net = document.getElementById('net');
+    const decision = document.getElementById('decision');
+    const logEl = document.getElementById('log');
+    const envEl = document.getElementById('env');
+
+    const load = () => JSON.parse(localStorage.getItem(KEY) || '[]');
+    const render = () => {
+      const items = load();
+      logEl.innerHTML = items.length
+        ? items.map((i) => `<li><strong>${i.time}</strong> · ${i.env} · ${i.stage}<br><span class="muted">${i.note}</span></li>`).join('')
+        : '<li class="muted">No local events recorded yet.</li>';
+    };
+    const record = (stage, note) => {
+      const items = [{ time: new Date().toLocaleTimeString(), env: envEl.value, stage, note }, ...load()].slice(0, 12);
+      localStorage.setItem(KEY, JSON.stringify(items));
+      decision.textContent = `${stage} — ${note}`;
+      render();
+    };
+
+    document.getElementById('toggleNet').onclick = (e) => {
+      offline = !offline;
+      net.textContent = offline ? 'Mode: Offline (local)' : 'Mode: Intermittent (queued sync)';
+      e.target.textContent = offline ? 'Switch to Intermittent Link' : 'Switch to Offline';
+    };
+    document.getElementById('override').onclick = () => {
+      hold = !hold;
+      document.getElementById('override').textContent = hold ? 'Release human hold' : 'Human override: Hold';
+      record('Override', hold ? 'Automation paused by operator.' : 'Bounded automation re-enabled.');
+    };
+    document.querySelectorAll('[data-ev]').forEach((btn) => {
+      btn.onclick = () => {
+        if (hold) return record('Blocked by override', 'Signal logged locally; no action taken.');
+        const ev = btn.dataset.ev;
+        if (ev === 'routine') record('Bounded action', 'Logged routine state; no escalation needed.');
+        if (ev === 'anomaly') record('Escalated locally', 'Confidence >= 75% policy gate; local alert fired.');
+        if (ev === 'uncertain') record('Held for human', 'Confidence < 70% threshold; action refused.');
+      };
+    });
+    document.getElementById('clear').onclick = () => { localStorage.removeItem(KEY); render(); };
+    render();
+  </script>
 </body>
 </html>
