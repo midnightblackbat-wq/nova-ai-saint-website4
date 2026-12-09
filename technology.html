@@ -19,6 +19,30 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 </head>
+  <script>
+  const fixP1 = () => {
+    const el = [...document.querySelectorAll('h1, h2, h3, h4, p, div, span')]
+      .find((n) => n.children.length === 0 && n.textContent.includes('Privacy-conscious intelligence'));
+    const card = el?.parentElement;
+    const row = card?.parentElement;
+    if (!row) return;
+    const apply = () => {
+      const mobile = window.innerWidth <= 768;
+      row.style.setProperty('display', mobile ? 'flex' : '', 'important');
+      row.style.setProperty('flex-direction', mobile ? 'column' : '', 'important');
+      [...row.children].forEach((c) => {
+        c.style.setProperty('width', mobile ? '100%' : '', 'important');
+        c.style.setProperty('min-width', '0', 'important');
+        c.style.setProperty('max-width', '100%', 'important');
+      });
+    };
+    apply();
+    window.addEventListener('resize', apply);
+  };
+  fixP1();
+  setTimeout(fixP1, 400);
+  </script>
+  
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
