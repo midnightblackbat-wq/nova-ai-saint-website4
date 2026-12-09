@@ -54,6 +54,16 @@
   addDemo();
   setTimeout(addDemo, 400);
   </script>
+  <script>
+  if (!document.getElementById('demo-fab')) {
+    const a = document.createElement('a');
+    a.id = 'demo-fab';
+    a.href = '/demo.html';
+    a.textContent = 'Try SAINT Demo ↗';
+    a.style.cssText = 'position:fixed;right:14px;bottom:14px;z-index:9999;padding:10px 14px;border-radius:999px;background:#2563eb;color:#fff;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45);';
+    document.body.appendChild(a);
+  }
+  </script>
   
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
