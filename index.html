@@ -31,6 +31,30 @@
 }
 </script>
 </head>
+  <script>
+  const addDemo = () => {
+    document.querySelectorAll('a[href*="contact"]').forEach((link) => {
+      const parent = link.parentElement;
+      const container = parent?.tagName === 'LI' ? parent.parentElement : parent;
+      if (!container || container.querySelector('a[href="/demo.html"]')) return;
+
+      const demo = link.cloneNode(true);
+      demo.href = '/demo.html';
+      demo.textContent = 'Demo';
+
+      if (parent?.tagName === 'LI') {
+        const li = parent.cloneNode(false);
+        li.appendChild(demo);
+        container.appendChild(li);
+      } else {
+        container.appendChild(demo);
+      }
+    });
+  };
+  addDemo();
+  setTimeout(addDemo, 400);
+  </script>
+  
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
