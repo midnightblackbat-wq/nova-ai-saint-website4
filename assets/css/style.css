@@ -1030,3 +1030,17 @@ em{font-style:italic}
   body{background:#fff;color:#000}
   .section{padding-block:24px}
 }
+@media (max-width: 768px) {
+  [class*="grid"],
+  [class*="cards"],
+  [class*="principles"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  [class*="grid"] > *,
+  [class*="cards"] > *,
+  [class*="principles"] > * {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+}
