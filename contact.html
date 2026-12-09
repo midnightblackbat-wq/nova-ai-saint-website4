@@ -19,6 +19,23 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 </head>
+  <script>
+  const fixContact = () => {
+    document.querySelectorAll('a, p, div, span').forEach((el) => {
+      if (el.children.length > 0) return;
+      if (el.textContent.includes('contact@nova-ai.tech')) {
+        el.textContent = el.textContent.replaceAll('contact@nova-ai.tech', 'contact@novaaisaint.tech');
+        if (el.tagName === 'A') el.href = 'mailto:contact@novaaisaint.tech';
+      }
+      if (el.textContent.includes('deployment notes in the project README')) {
+        el.remove();
+      }
+    });
+  };
+  fixContact();
+  setTimeout(fixContact, 400);
+  </script>
+  
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
