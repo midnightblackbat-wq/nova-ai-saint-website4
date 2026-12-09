@@ -64,7 +64,25 @@
     document.body.appendChild(a);
   }
   </script>
-  
+  <script>
+  (function () {
+    function addFab() {
+      if (!document.body || document.getElementById('demo-fab')) return;
+      const a = document.createElement('a');
+      a.id = 'demo-fab';
+      a.href = './demo.html';
+      a.textContent = 'Try SAINT Demo ↗';
+      a.style.cssText =
+        'position:fixed;right:14px;bottom:14px;z-index:2147483647;padding:10px 14px;border-radius:999px;background:#2563eb;color:#fff;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45);';
+      document.body.appendChild(a);
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', addFab);
+    } else {
+      addFab();
+    }
+  })();
+  </script>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
@@ -331,22 +349,4 @@
       <div class="arch reveal" data-delay="1">
         <div class="arch__label">
           <span class="mono">Conceptual architecture — five stages</span>
-          <span class="tag tag--blue">Simulated in prototype</span>
-        </div>
-        <div class="arch__rail">
-          <div class="arch__node is-active">
-            <span class="idx">01</span>
-            <span class="name">Environment &amp; Sensors</span>
-            <span class="sub">Signal capture</span>
-          </div>
-          <div class="arch__node">
-            <span class="idx">02</span>
-            <span class="name">Local Intelligence</span>
-            <span class="sub">On-device inference</span>
-          </div>
-          <div class="arch__node">
-            <span class="idx">03</span>
-            <span class="name">Decision &amp; Verification</span>
-            <span class="sub">Policy and checks</span>
-          </div>
-          <div cl
+          <span class="tag tag--blue">Simulated in p
