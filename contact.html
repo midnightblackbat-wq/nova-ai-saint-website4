@@ -288,3 +288,17 @@
 </script>
 </body>
 </html>
+
+<script>
+  document.querySelectorAll('a[href^="mailto:"]').forEach((a) => {
+    a.href = 'mailto:contact@novaaisaint.tech';
+    a.textContent = 'contact@novaaisaint.tech';
+  });
+
+  document.querySelectorAll('p').forEach((p) => {
+    if (p.textContent.includes('deployment notes in the project README')) {
+      p.remove();
+    }
+  });
+</script>
+
