@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Nova AI — Investor, Partnership and Technology Enquiries</title>
+<meta name="description" content="Contact Nova AI about SAINT: investor enquiries, partnership and pilot opportunities, technology and integration questions, or general enquiries.">
+<link rel="canonical" href="https://nova-ai.tech/contact.html">
+<meta name="theme-color" content="#070A0F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nova AI">
+<meta property="og:title" content="Contact Nova AI">
+<meta property="og:description" content="Investor, partnership, technology and general enquiries about the SAINT platform.">
+<meta property="og:url" content="https://nova-ai.tech/contact.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="/" aria-label="Nova AI — home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#8FC0FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2.5 21 7.5v9L12 21.5 3 16.5v-9z"/><circle cx="12" cy="12" r="3.2"/>
+        </svg>
+      </span>
+      <span class="brand__text"><span>Nova AI</span><span class="brand__sub">SAINT Platform</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/saint.html">SAINT</a>
+      <a href="/technology.html">Technology</a>
+      <a href="/validation.html">Validation</a>
+      <a href="/about.html">About</a>
+      <a href="/investors.html">Investors</a>
+      <a href="/contact.html" aria-current="page">Contact</a>
+    </nav>
+    <div class="header__actions">
+      <a class="btn btn--ghost btn--sm" href="/investors.html">Investor briefing</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="/saint.html">SAINT</a>
+    <a href="/technology.html">Technology</a>
+    <a href="/validation.html">Validation</a>
+    <a href="/about.html">About Nova AI</a>
+    <a href="/investors.html">Investors</a>
+    <a href="/contact.html" aria-current="page">Contact</a>
+    <a class="btn btn--primary" href="/investors.html">Request the investor briefing</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><span>Contact</span>
+      </nav>
+      <h1>Start a conversation.</h1>
+      <p class="lede">Nova AI welcomes enquiries from investors, integration and hardware partners, care and accessibility organisations, and anyone with a genuine interest in offline-first intelligent systems.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+
+      <!-- ============ FORM ============ -->
+      <div class="reveal">
+        <h2 style="font-size:clamp(1.6rem,2.6vw,2.1rem);margin-bottom:10px">Send an enquiry</h2>
+        <p style="font-size:.94rem;color:var(--text-dim);margin-bottom:34px;max-width:56ch">Fields marked with an asterisk are required. Please include enough context for us to route your enquiry appropriately.</p>
+
+        <form class="form"
+              id="contact-form"
+              name="contact"
+              method="POST"
+              data-netlify="true"
+              netlify-honeypot="company_website"
+              data-endpoint=""
+              data-email="contact@nova-ai.tech"
+              novalidate>
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp">
+            <label for="company_website">Leave this field empty</label>
+            <input type="text" id="company_website" name="company_website" tabindex="-1" autocomplete="off">
+          </p>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-required="true" aria-describedby="name-error" placeholder="Your full name">
+              <span class="field__error" id="name-error" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" aria-describedby="email-error" placeholder="you@organisation.com">
+              <span class="field__error" id="email-error" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="organisation">Organisation</label>
+              <input type="text" id="organisation" name="organisation" autocomplete="organization" placeholder="Company or institution">
+            </div>
+            <div class="field">
+              <label for="enquiryType">Enquiry type <span class="req" aria-hidden="true">*</span></label>
+              <select id="enquiryType" name="enquiryType" required aria-required="true">
+                <option value="Investor">Investor enquiry</option>
+                <option value="Partnership">Partnership or pilot</option>
+                <option value="Technology">Technology or integration</option>
+                <option value="General">General enquiry</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" required aria-required="true" aria-describedby="message-error message-hint" placeholder="Tell us about your interest in SAINT, the context you are working in, and what you would like to discuss."></textarea>
+            <span class="field__hint" id="message-hint">Please avoid including sensitive personal information in this form.</span>
+            <span class="field__error" id="message-error" role="alert"></span>
+          </div>
+
+          <div class="form__status" role="status" aria-live="polite"></div>
+
+          <div class="btn-row" style="margin-top:6px">
+            <button class="btn btn--primary" type="submit">
+              Send enquiry
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </button>
+          </div>
+
+          <p class="xs muted" style="margin-top:6px;max-width:60ch">By submitting this form you agree to our <a href="/privacy.html" style="color:var(--blue-soft)">Privacy Policy</a>. We use your details only to respond to your enquiry.</p>
+        </form>
+      </div>
+
+      <!-- ============ ASIDE ============ -->
+      <aside class="contact-aside reveal" data-delay="1">
+        <div class="contact-card">
+          <h4>Enquiry channels</h4>
+          <p>Use the form, or select the category that fits your enquiry.</p>
+          <ul>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V9M8 16V4M13 16v-5M18 16v-8"/></svg>
+              <span><strong style="color:var(--text)">Investors</strong><br>Briefing pack, capital requirements and due diligence.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5v9M5.5 10h9"/></svg>
+              <span><strong style="color:var(--text)">Partnership</strong><br>Pilot sites, hardware and integration collaboration.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="14" height="12" rx="2"/><path d="M7 8h6M7 12h4"/></svg>
+              <span><strong style="color:var(--text)">Technology</strong><br>Architecture review, technical due diligence, research.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17s-6-3.6-6-7.7A3.4 3.4 0 0 1 10 7a3.4 3.4 0 0 1 6 2.3C16 13.4 10 17 10 17z"/></svg>
+              <span><strong style="color:var(--text)">General</strong><br>Media, careers, accessibility feedback, anything else.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-card">
+          <h4>Direct email</h4>
+          <p><a href="mailto:contact@nova-ai.tech">contact@nova-ai.tech</a></p>
+          <p class="xs muted" style="margin-top:10px">This address is configurable — see the deployment notes in the project README if you are hosting this site yourself.</p>
+        </div>
+
+        <div class="contact-card">
+          <h4>Where we are</h4>
+          <p>Prototyped in South Africa, with plans for Canadian headquarters and future operations.</p>
+          <p class="xs muted" style="margin-top:10px">Nova AI is an early-stage company and does not currently operate public offices. Meetings are arranged by appointment.</p>
+        </div>
+
+        <div class="contact-card">
+          <h4>Response time</h4>
+          <p>We aim to respond to enquiries within two business days. Investor and partnership enquiries are reviewed individually.</p>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section--ink section--hairline">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Before you write</span>
+        <h2>Common questions.</h2>
+      </div>
+      <div class="grid grid--2">
+        <article class="card reveal">
+          <h4>Is SAINT available to buy or deploy?</h4>
+          <p>No. SAINT is at simulation prototype stage. There is no production product, licence or deployment available today. Nova AI is engaging with partners and investors to fund the production development phase.</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <h4>Can I see a demonstration?</h4>
+          <p>Walkthroughs of the prototype can be arranged for investors, technical partners and prospective pilot sites. Mention your context in the form and we will follow up.</p>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <h4>Do you work with hardware manufacturers?</h4>
+          <p>Yes — sensor and embedded hardware integration is the principal engineering work ahead. We are actively interested in partners who can support it.</p>
+        </article>
+        <article class="card reveal" data-delay="3">
+          <h4>Where is the company based?</h4>
+          <p>SAINT was prototyped in South Africa. Nova AI plans a Canadian headquarters and future operations. Company registration and address details are provided directly in a formal engagement.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="/" aria-label="Nova AI — home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#8FC0FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.5 21 7.5v9L12 21.5 3 16.5v-9z"/><circle cx="12" cy="12" r="3.2"/>
+            </svg>
+          </span>
+          <span class="brand__text"><span>Nova AI</span><span class="brand__sub">SAINT Platform</span></span>
+        </a>
+        <p>Nova AI is developing SAINT, an offline-first AI platform for real-world environments. Prototyped in South Africa, with plans for Canadian headquarters and future operations.</p>
+      </div>
+      <div class="footer__col">
+        <h5>Platform</h5>
+        <ul>
+          <li><a href="/saint.html">SAINT</a></li>
+          <li><a href="/technology.html">Technology</a></li>
+          <li><a href="/validation.html">Validation</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="/about.html">About Nova AI</a></li>
+          <li><a href="/investors.html">Investors</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Enquiries</h5>
+        <ul>
+          <li><a href="/investors.html">Investor enquiries</a></li>
+          <li><a href="/contact.html?type=Partnership">Partnership enquiries</a></li>
+          <li><a href="/contact.html?type=Technology">Technology enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> Nova AI. All rights reserved. SAINT is a platform in development.</p>
+      <div class="footer__legal">
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js" defer></script>
+<script>
+  /* Pre-select enquiry type from ?type=Investor etc. */
+  (function () {
+    var sel = document.getElementById('enquiryType');
+    if (!sel) return;
+    var params = new URLSearchParams(window.location.search);
+    var type = params.get('type');
+    if (!type) return;
+    var match = Array.prototype.some.call(sel.options, function (o) {
+      if (o.value.toLowerCase() === type.toLowerCase()) { sel.value = o.value; return true; }
+      return false;
+    });
+    if (match) {
+      var msg = document.getElementById('message');
+      if (msg && !msg.value) msg.focus({ preventScroll: true });
+    }
+  })();
+</script>
+</body>
+</html>

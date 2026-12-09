@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validation &amp; Testing | Nova AI SAINT Prototype</title>
+<meta name="description" content="The SAINT development and validation journey: prototype development, simulation testing, user feedback, product refinement and future pilot deployment objectives.">
+<link rel="canonical" href="https://nova-ai.tech/validation.html">
+<meta name="theme-color" content="#070A0F">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nova AI">
+<meta property="og:title" content="Validation &amp; Testing | Nova AI SAINT Prototype">
+<meta property="og:description" content="How SAINT has been developed and tested: simulation, structured user feedback and refinement — and what pilot deployment will require.">
+<meta property="og:url" content="https://nova-ai.tech/validation.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="/" aria-label="Nova AI — home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#8FC0FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2.5 21 7.5v9L12 21.5 3 16.5v-9z"/><circle cx="12" cy="12" r="3.2"/>
+        </svg>
+      </span>
+      <span class="brand__text"><span>Nova AI</span><span class="brand__sub">SAINT Platform</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/saint.html">SAINT</a>
+      <a href="/technology.html">Technology</a>
+      <a href="/validation.html" aria-current="page">Validation</a>
+      <a href="/about.html">About</a>
+      <a href="/investors.html">Investors</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header__actions">
+      <a class="btn btn--ghost btn--sm" href="/investors.html">Investor briefing</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="/saint.html">SAINT</a>
+    <a href="/technology.html">Technology</a>
+    <a href="/validation.html" aria-current="page">Validation</a>
+    <a href="/about.html">About Nova AI</a>
+    <a href="/investors.html">Investors</a>
+    <a href="/contact.html">Contact</a>
+    <a class="btn btn--primary" href="/investors.html">Request the investor briefing</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><span>Validation</span>
+      </nav>
+      <span class="status-chip"><span class="dot" aria-hidden="true"></span>Prototype validation · reported by Nova AI</span>
+      <h1>Tested against how people actually behave.</h1>
+      <p class="lede">A platform built for safety, privacy and accessibility cannot be validated by engineering alone. This page sets out how SAINT has been developed, how it has been tested, what the feedback has changed, and what still has to be proven before pilot deployment.</p>
+    </div>
+  </section>
+
+  <!-- ============ HEADLINE FIGURES ============ -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="stats reveal">
+        <div class="stat">
+          <div class="stat__value"><span data-count="14000" data-prefix="~">~14,000</span></div>
+          <div class="stat__label">People engaged across the prototype validation programme, as reported by Nova AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value">4</div>
+          <div class="stat__label">Refinement cycles informed by structured user feedback</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value">5</div>
+          <div class="stat__label">Architectural stages exercised in simulation testing</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value">0</div>
+          <div class="stat__label">Production deployments — pilot deployment is a future objective</div>
+        </div>
+      </div>
+      <p class="note">Engagement figures, feedback statistics and recognition awards described on this page are reported by Nova AI from its own prototype programme. They have not been independently audited. They describe prototype validation and user research, not production performance, certification or regulatory approval.</p>
+    </div>
+  </section>
+
+  <!-- ============ JOURNEY ============ -->
+  <section class="section section--ink section--hairline">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Development journey</span>
+        <h2>From concept to validated prototype.</h2>
+        <p class="lede">The programme has moved through four broad phases. Each phase produced a specific class of evidence and a specific set of changes to the platform.</p>
+      </div>
+
+      <div class="timeline reveal" data-delay="1">
+        <div class="timeline__item">
+          <span class="timeline__phase">Phase 01 — Concept and architecture</span>
+          <h4>Defining the problem before the product</h4>
+          <p>Work began with the constraints rather than the features: environments where connectivity is unreliable, where personal data is sensitive, and where automated action carries real consequence. Those constraints produced the five-stage loop and the offline-first requirement that governs everything since.</p>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__phase">Phase 02 — Simulation prototype</span>
+          <h4>Building a working model of the loop</h4>
+          <p>The prototype implements the architecture end to end in a simulated environment: modelled sensor inputs, local interpretation, policy and confidence gating, bounded automation, and a complete event record. Simulation allowed the decision layer to be examined under conditions that would be expensive or unsafe to reproduce physically.</p>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__phase">Phase 03 — User validation</span>
+          <h4>Putting the concept in front of real people</h4>
+          <p>Nova AI reports that approximately 14,000 people took part in the prototype validation programme. Engagement focused on whether the concept was understood, whether the privacy and safety model was trusted, and whether the interaction model worked for people with varied abilities and levels of technical confidence.</p>
+        </div>
+        <div class="timeline__item timeline__item--now">
+          <span class="timeline__phase">Phase 04 — Refinement · current</span>
+          <h4>Turning feedback into design decisions</h4>
+          <p>Feedback has driven successive rounds of refinement across interaction design, escalation logic and the clarity of the safety model. The platform is currently in this phase: consolidating what validation has established, and preparing the engineering work required for production development.</p>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__phase">Phase 05 — Production development · next</span>
+          <h4>Replacing modelled inputs with real ones</h4>
+          <p>The next phase is the substantial engineering effort: sensor and device integration, optimised on-device models, hardened failure-mode testing, and the operational tooling that any deployed system requires.</p>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__phase">Phase 06 — Pilot deployment · objective</span>
+          <h4>First field deployments with partner sites</h4>
+          <p>The objective is controlled pilot deployment in real environments — care settings, accessibility contexts and resource-constrained sites — with defined success criteria, close supervision and a published account of what the pilots demonstrate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHAT WAS TESTED ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Validation scope</span>
+        <h2>What the programme set out to learn.</h2>
+        <p class="lede">The validation work was designed around questions the architecture could not answer on its own — questions about comprehension, trust, accessibility and the acceptability of automated action.</p>
+      </div>
+
+      <div class="grid grid--2">
+        <article class="card reveal">
+          <span class="card__num">Comprehension</span>
+          <h4>Is the concept legible?</h4>
+          <p>Could participants explain back what SAINT does, where the intelligence runs, and why offline operation matters — without technical background? Legibility is a precondition for informed consent to automation.</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <span class="card__num">Trust</span>
+          <h4>Is the privacy model believed?</h4>
+          <p>Local processing is only valuable if users trust it. Feedback examined whether the privacy architecture was understood and whether it changed willingness to use the system in a care or home setting.</p>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <span class="card__num">Accessibility</span>
+          <h4>Does it work for everyone?</h4>
+          <p>Interaction was assessed across varied abilities, literacies and devices, with particular attention to users who are frequently excluded by interfaces designed for confident smartphone users.</p>
+        </article>
+        <article class="card reveal" data-delay="3">
+          <span class="card__num">Acceptability</span>
+          <h4>Where is automation welcome?</h4>
+          <p>Participants were asked which decisions they would delegate, which they would want escalated, and where automated action would feel intrusive. The answers directly shaped the escalation model.</p>
+        </article>
+      </div>
+
+      <div class="callout reveal">
+        <h4>What this validation does not establish</h4>
+        <p>User validation of a simulation prototype does not demonstrate field reliability, safety performance, clinical or care outcomes, or regulatory compliance. Those require production hardware, controlled pilots and independent assessment. Nova AI does not claim them.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHAT CHANGED ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Product refinement</span>
+        <h2>What the feedback changed.</h2>
+        <p class="lede">Validation is only meaningful if it alters the product. These are the areas where user feedback produced concrete design change.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card reveal">
+          <span class="card__num">01</span>
+          <h4>Escalation over action</h4>
+          <p>Participants consistently preferred to be told and asked rather than acted upon in ambiguous situations. The decision layer now defaults to escalation when confidence is not high.</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <span class="card__num">02</span>
+          <h4>Plain-language reasoning</h4>
+          <p>Event records were rewritten around explanation rather than telemetry: what was observed, what the system concluded, and why it did what it did.</p>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <span class="card__num">03</span>
+          <h4>Lower interaction burden</h4>
+          <p>Setup and routine interaction were simplified for users with low digital confidence, reducing the number of steps required to reach a safe default state.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card__num">04</span>
+          <h4>Visible local processing</h4>
+          <p>The privacy model was made explicit in the interface rather than documented separately — participants wanted to see where data was being handled.</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <span class="card__num">05</span>
+          <h4>Carer-first views</h4>
+          <p>In caregiving scenarios, feedback favoured a summary view for staff over per-resident detail, with detail available on demand rather than by default.</p>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <span class="card__num">06</span>
+          <h4>Conservative failure behaviour</h4>
+          <p>Where the system could not determine state, the preferred behaviour was to hold and notify — not to guess. This is now a structural rule in the decision layer.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RECOGNITION ============ -->
+  <section class="section section--navy">
+    <div class="container split">
+      <div class="split__body reveal">
+        <span class="eyebrow">Recognition</span>
+        <h2>External acknowledgement of the work.</h2>
+        <p class="lede">Nova AI reports that the SAINT prototype has received recognition from independent award and innovation programmes during the validation period.</p>
+        <p>Recognition of this kind reflects the strength of a concept and the quality of its presentation. It is not a technical certification, a safety approval, or evidence of production readiness, and Nova AI does not present it as such.</p>
+        <div class="btn-row" style="margin-top:28px">
+          <a class="btn btn--ghost" href="/contact.html?type=General">Request validation detail</a>
+        </div>
+      </div>
+
+      <div class="reveal" data-delay="1">
+        <div class="card">
+          <span class="card__num">Reported by Nova AI</span>
+          <ul class="feature-list" style="margin-top:0">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="7.5" r="4"/><path d="M7 11l-1.5 6L10 15l4.5 2-1.5-6"/></svg>
+              <span><strong>Innovation recognition</strong> — acknowledgement from independent award and innovation programmes during the prototype validation period.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V9M8 16V4M13 16v-5M18 16v-8"/></svg>
+              <span><strong>Structured feedback</strong> — responses collected across a large participant base and used to drive documented product change.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.5"/><path d="M6.5 10.5 9 13l4.5-5"/></svg>
+              <span><strong>Participant engagement</strong> — approximately 14,000 people engaged across the validation programme.</span>
+            </li>
+          </ul>
+          <p class="note" style="margin-top:22px">Specific award names, dates and feedback percentages can be provided on request as part of an investor or partner briefing. They are reported by Nova AI and are not independently verified on this site.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ USE CASES ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Real-world use cases</span>
+        <h2>Where pilot deployment is being targeted.</h2>
+        <p class="lede">These are the scenarios the platform has been designed and validated against. They are pilot objectives, not existing installations.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card reveal">
+          <span class="card__num">Care</span>
+          <h4>Supported living and care facilities</h4>
+          <p>Routine awareness, night-time monitoring and escalation to carers — with personal data remaining on site and a summary view that respects staff attention.</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <span class="card__num">Accessibility</span>
+          <h4>Assistive daily living</h4>
+          <p>Local environmental control and assistance for users with motor, sensory or cognitive access needs, with latency independent of network conditions.</p>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <span class="card__num">Energy</span>
+          <h4>Constrained energy environments</h4>
+          <p>Local scheduling and load awareness where supply interruption and tariff windows make centralised optimisation impractical.</p>
+        </article>
+      </div>
+
+      <div class="callout callout--warn reveal">
+        <h4>Pilot criteria</h4>
+        <p>Any pilot would require defined success criteria agreed in advance, close operational supervision, appropriate data-handling agreements, and a commitment to publish what the pilot demonstrates — including where it falls short. Nova AI is not currently operating a pilot and has no signed pilot partners to announce.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div class="cta-band__inner">
+          <div>
+            <span class="eyebrow">Next</span>
+            <h2>Interested in the validation evidence?</h2>
+            <p>Detailed feedback data, refinement records and award documentation can be shared under an appropriate engagement.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="/contact.html?type=Investor">
+              Request the briefing pack
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="/investors.html">Investor information</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="/" aria-label="Nova AI — home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#8FC0FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.5 21 7.5v9L12 21.5 3 16.5v-9z"/><circle cx="12" cy="12" r="3.2"/>
+            </svg>
+          </span>
+          <span class="brand__text"><span>Nova AI</span><span class="brand__sub">SAINT Platform</span></span>
+        </a>
+        <p>Nova AI is developing SAINT, an offline-first AI platform for real-world environments. Prototyped in South Africa, with plans for Canadian headquarters and future operations.</p>
+      </div>
+      <div class="footer__col">
+        <h5>Platform</h5>
+        <ul>
+          <li><a href="/saint.html">SAINT</a></li>
+          <li><a href="/technology.html">Technology</a></li>
+          <li><a href="/validation.html">Validation</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="/about.html">About Nova AI</a></li>
+          <li><a href="/investors.html">Investors</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Enquiries</h5>
+        <ul>
+          <li><a href="/investors.html">Investor enquiries</a></li>
+          <li><a href="/contact.html?type=Partnership">Partnership enquiries</a></li>
+          <li><a href="/contact.html?type=Technology">Technology enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> Nova AI. All rights reserved. SAINT is a platform in development.</p>
+      <div class="footer__legal">
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

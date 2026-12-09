@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technology &amp; Architecture | Nova AI SAINT Platform</title>
+<meta name="description" content="The SAINT architecture: offline-first operation, privacy-conscious local intelligence, edge-device deployment, safety-oriented automation and resilient system design. A conceptual architecture, simulated in prototype.">
+<link rel="canonical" href="https://nova-ai.tech/technology.html">
+<meta name="theme-color" content="#070A0F">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nova AI">
+<meta property="og:title" content="Technology &amp; Architecture | Nova AI SAINT Platform">
+<meta property="og:description" content="Offline-first operation, privacy-conscious intelligence, edge deployment and safety-oriented automation — the five-stage SAINT architecture.">
+<meta property="og:url" content="https://nova-ai.tech/technology.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="/" aria-label="Nova AI — home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#8FC0FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2.5 21 7.5v9L12 21.5 3 16.5v-9z"/><circle cx="12" cy="12" r="3.2"/>
+        </svg>
+      </span>
+      <span class="brand__text"><span>Nova AI</span><span class="brand__sub">SAINT Platform</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="/saint.html">SAINT</a>
+      <a href="/technology.html" aria-current="page">Technology</a>
+      <a href="/validation.html">Validation</a>
+      <a href="/about.html">About</a>
+      <a href="/investors.html">Investors</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header__actions">
+      <a class="btn btn--ghost btn--sm" href="/investors.html">Investor briefing</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="/saint.html">SAINT</a>
+    <a href="/technology.html" aria-current="page">Technology</a>
+    <a href="/validation.html">Validation</a>
+    <a href="/about.html">About Nova AI</a>
+    <a href="/investors.html">Investors</a>
+    <a href="/contact.html">Contact</a>
+    <a class="btn btn--primary" href="/investors.html">Request the investor briefing</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span>/</span><span>Technology</span>
+      </nav>
+      <span class="status-chip"><span class="dot" aria-hidden="true"></span>Conceptual architecture · simulated</span>
+      <h1>An architecture built for the moment the connection drops.</h1>
+      <p class="lede">SAINT is engineered around a local-first loop: sense, interpret, verify, act, record. This page sets out the design principles behind that loop, the five stages of the system, and the boundary between what is simulated in the prototype and what production integration requires.</p>
+    </div>
+  </section>
+
+  <!-- ============ INTERACTIVE ARCHITECTURE ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Interactive architecture</span>
+        <h2>Five stages. One continuous loop.</h2>
+        <p class="lede">Select any stage to see what it does, how it behaves offline, and what is simulated in the current prototype. This is a conceptual architecture diagram: it describes the intended production system, not a deployed installation.</p>
+      </div>
+
+      <div class="arch reveal" data-arch data-delay="1">
+        <div class="arch__label">
+          <span class="mono">Environment &amp; Sensors → Local Intelligence → Decision &amp; Verification → Automation &amp; Safety → Monitoring &amp; History</span>
+          <span class="tag tag--blue">Conceptual</span>
+        </div>
+
+        <div class="arch__rail" role="tablist" aria-label="Architecture stages">
+          <button class="arch__node" type="button" role="tab" id="arch-tab-0" aria-controls="arch-panel" aria-selected="true" tabindex="0">
+            <span class="idx">01</span>
+            <span class="name">Environment &amp; Sensors</span>
+            <span class="sub">Signal capture</span>
+          </button>
+          <button class="arch__node" type="button" role="tab" id="arch-tab-1" aria-controls="arch-panel" aria-selected="false" tabindex="-1">
+            <span class="idx">02</span>
+            <span class="name">Local Intelligence</span>
+            <span class="sub">On-device inference</span>
+          </button>
+          <button class="arch__node" type="button" role="tab" id="arch-tab-2" aria-controls="arch-panel" aria-selected="false" tabindex="-1">
+            <span class="idx">03</span>
+            <span class="name">Decision &amp; Verification</span>
+            <span class="sub">Policy and checks</span>
+          </button>
+          <button class="arch__node" type="button" role="tab" id="arch-tab-3" aria-controls="arch-panel" aria-selected="false" tabindex="-1">
+            <span class="idx">04</span>
+            <span class="name">Automation &amp; Safety</span>
+            <span class="sub">Bounded response</span>
+          </button>
+          <button class="arch__node" type="button" role="tab" id="arch-tab-4" aria-controls="arch-panel" aria-selected="false" tabindex="-1">
+            <span class="idx">05</span>
+            <span class="name">Monitoring &amp; History</span>
+            <span class="sub">Event record</span>
+          </button>
+        </div>
+
+        <div class="arch__panel" id="arch-panel" role="tabpanel" aria-labelledby="arch-tab-0" aria-live="polite">
+          <h4 data-arch-title>Environment and Sensors</h4>
+          <p data-arch-body>The layer where the physical world becomes data. In a production deployment this would draw on environmental, occupancy, motion, contact and equipment sensors, plus manual and scheduled inputs. In the current simulation prototype these inputs are modelled rather than hardware-sourced, so the behaviour of the pipeline can be studied before sensor integration.</p>
+          <div class="arch__tags" data-arch-tags>
+            <span class="tag tag--blue">Modelled inputs</span>
+            <span class="tag tag--blue">Sensor-ready interface</span>
+            <span class="tag tag--blue">Time-series capture</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="note">The diagram is a conceptual representation of the intended system. Stage boundaries, component names and data flows are design decisions subject to change during production development.</p>
+    </div>
+  </section>
+
+  <!-- ============ DESIGN PRINCIPLES ============ -->
+  <section class="section section--ink section--hairline">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Design principles</span>
+        <h2>Seven constraints that shaped the system.</h2>
+        <p class="lede">Each principle below resolves a specific failure mode observed in cloud-dependent automation when it meets a real environment.</p>
+      </div>
+
+      <div class="grid grid--3">
+        <article class="card reveal">
+          <span class="card__num">P1</span>
+          <h4>Offline-first operation</h4>
+          <p>Local operation is the default state, not a degraded fallback. The system is designed to be complete without a network, and to treat connectivity as an optional enhancement for synchronisation and oversight.</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <span class="card__num">P2</span>
+          <h4>Privacy-conscious intelligence</h4>
+          <p>Raw observations are processed where they are generated. There is no architectural requirement to transmit personal or environmental data to a third-party inference provider.</p>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <span class="card__num">P3</span>
+          <h4>Edge-device deployment</h4>
+          <p>Model size, memory and power draw are treated as primary constraints. The target is modest, low-power hardware at the point of use — not a rack in a data centre.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card__num">P4</span>
+          <h4>Intelligent automation</h4>
+          <p>Automation is driven by interpreted context rather than fixed thresholds alone, so the system can distinguish routine variation from a genuine anomaly.</p>
+        </article>
+        <article class="card reveal" data-delay="1">
+          <span class="card__num">P5</span>
+          <h4>Environmental monitoring</h4>
+          <p>Continuous, time-stamped local observation builds a baseline for a specific place and routine — the reference against which deviation becomes meaningful.</p>
+        </article>
+        <article class="card reveal" data-delay="2">
+          <span class="card__num">P6</span>
+          <h4>Resilient system design</h4>
+          <p>Graceful degradation, conservative defaults and recoverable state. A failure in one stage should not cascade into unsafe behaviour in another.</p>
+        </article>
+        <article class="card reveal">
+          <span class="card__num">P7</span>
+          <h4>Safety-oriented automation</h4>
+          <p>Safety constraints are structural. Actions are bounded, reversible where possible, and always subject to human override — with the reasoning recorded.</p>
+        </article>
+        <article class="card reveal" data-delay="1" style="grid-column:span 2;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(160deg,rgba(47,123,255,.14),rgba(47,123,255,.02));border-color:rgba(90,155,255,.28)">
+          <span class="card__num">P8 — Forward path</span>
+          <h4 style="margin-bottom:12px">Future integration with real sensors and hardware</h4>
+          <p style="margin-bottom:18px">The prototype defines the interfaces; production development replaces modelled inputs with physical sensor integration, device protocols and field-calibrated models. This is the principal engineering work ahead.</p>
+          <a class="link-arrow" href="/validation.html">See the development and validation path
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OFFLINE VS CONNECTED ============ -->
+  <section class="section section--paper">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Operating modes</span>
+        <h2>What changes when the link comes back.</h2>
+        <p class="lede">SAINT is designed to behave identically in its core function whether or not a connection exists. Connectivity adds oversight and coordination; it does not add basic capability.</p>
+      </div>
+
+      <div class="grid grid--2 reveal" data-delay="1">
+        <div class="card">
+          <span class="card__num">Mode A — Disconnected</span>
+          <h4 style="margin-bottom:14px">Full local operation</h4>
+          <ul class="feature-list" style="margin-top:0">
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 8 14.5 16 6"/></svg><span>Local inference and decision-making continue</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 8 14.5 16 6"/></svg><span>Automation and escalation paths remain active</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 8 14.5 16 6"/></svg><span>Event history accumulates on the device</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 8 14.5 16 6"/></svg><span>No dependency on a remote model provider</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="card__num">Mode B — Connected</span>
+          <h4 style="margin-bottom:14px">Optional coordination layer</h4>
+          <ul class="feature-list" style="margin-top:0">
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 8 14.5 16 6"/></svg><span>Event history synchronised for remote review</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 8 14.5 16 6"/></svg><span>Policy and model updates delivered to devices</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 8 14.5 16 6"/></svg><span>Multi-site coordination where an operator enables it</span></li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 8 14.5 16 6"/></svg><span>Explicit, operator-controlled data sharing only</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout reveal" data-delay="2">
+        <h4>Why this matters commercially</h4>
+        <p>Offline-first design removes two recurring costs from real-world deployments: continuous bandwidth, and the operational risk of a system that stops working when the link does. It also changes the data-protection posture, because sensitive observations need never leave the site by default.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ENGINEERING STATUS ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="split">
+        <div class="split__body reveal">
+          <span class="eyebrow">Engineering status</span>
+          <h2>Where the build actually stands.</h2>
+          <p class="lede">Nova AI is deliberate about the distinction between an architecture that has been simulated and a system that has been deployed. The prototype demonstrates the loop; production development is the work that follows.</p>
+          <ul class="feature-list">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M10 6.5v7M6.5 10h7"/></svg>
+              <span><strong>Simulated:</strong> the five-stage loop, decision policy, escalation logic and event history.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M10 6.5v7M6.5 10h7"/></svg>
+              <span><strong>Modelled:</strong> environmental inputs, occupancy patterns and equipment state.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M10 6.5v7M6.5 10h7"/></svg>
+              <span><strong>Not yet built:</strong> physical sensor integration, hardened on-device models, field pilots and operational tooling.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="reveal" data-delay="1">
+          <div class="card" style="padding:clamp(26px,3vw,36px)">
+            <span class="card__num">System properties</span>
+            <div class="stats" style="grid-template-columns:1fr 1fr;margin-top:8px">
+              <div class="stat" style="background:transparent;padding:18px 0">
+                <div class="stat__value" style="font-size:1.9rem">Local</div>
+                <div class="stat__label">Inference and decision-making location</div>
+              </div>
+              <div class="stat" style="background:transparent;padding:18px 0">
+                <div class="stat__value" style="font-size:1.9rem">5</div>
+                <div class="stat__label">Architectural stages in the loop</div>
+              </div>
+              <div class="stat" style="background:transparent;padding:18px 0">
+                <div class="stat__value" style="font-size:1.9rem">Bounded</div>
+                <div class="stat__label">Automation scope, by policy</div>
+              </div>
+              <div class="stat" style="background:transparent;padding:18px 0">
+                <div class="stat__value" style="font-size:1.9rem">Override</div>
+                <div class="stat__label">Human control at every stage</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--navy">
+    <div class="container">
+      <div class="cta-band reveal" style="background:rgba(255,255,255,.02)">
+        <div class="cta-band__inner">
+          <div>
+            <span class="eyebrow">Technical engagement</span>
+            <h2>Reviewing the architecture in depth?</h2>
+            <p>Nova AI welcomes technical due diligence conversations with engineering, integration and research partners.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="/contact.html?type=Technology">
+              Start a technical conversation
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="/validation.html">Validation record</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="/" aria-label="Nova AI — home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#8FC0FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.5 21 7.5v9L12 21.5 3 16.5v-9z"/><circle cx="12" cy="12" r="3.2"/>
+            </svg>
+          </span>
+          <span class="brand__text"><span>Nova AI</span><span class="brand__sub">SAINT Platform</span></span>
+        </a>
+        <p>Nova AI is developing SAINT, an offline-first AI platform for real-world environments. Prototyped in South Africa, with plans for Canadian headquarters and future operations.</p>
+      </div>
+      <div class="footer__col">
+        <h5>Platform</h5>
+        <ul>
+          <li><a href="/saint.html">SAINT</a></li>
+          <li><a href="/technology.html">Technology</a></li>
+          <li><a href="/validation.html">Validation</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="/about.html">About Nova AI</a></li>
+          <li><a href="/investors.html">Investors</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h5>Enquiries</h5>
+        <ul>
+          <li><a href="/investors.html">Investor enquiries</a></li>
+          <li><a href="/contact.html?type=Partnership">Partnership enquiries</a></li>
+          <li><a href="/contact.html?type=Technology">Technology enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span data-year>2026</span> Nova AI. All rights reserved. SAINT is a platform in development.</p>
+      <div class="footer__legal">
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
