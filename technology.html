@@ -305,6 +305,76 @@
     </div>
   </section>
 
+  <!-- ============ TECHNICAL EVIDENCE MATRIX ============ -->
+  <section class="section section--paper" id="technical-evidence">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Technical evidence</span>
+        <h2>What exists, what is simulated, and what comes next.</h2>
+        <p class="lede">This matrix separates the current prototype and user-feedback evidence from capabilities that still require engineering, hardware integration or independent testing. Status describes the evidence currently available to Nova AI; it is not a certification or safety approval.</p>
+      </div>
+
+      <div class="card reveal" style="overflow-x:auto;padding:clamp(18px,2.5vw,30px)">
+        <table style="width:100%;border-collapse:collapse;min-width:720px;text-align:left">
+          <thead>
+            <tr>
+              <th scope="col" style="padding:14px 12px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dim)">Area</th>
+              <th scope="col" style="padding:14px 12px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dim)">Current status</th>
+              <th scope="col" style="padding:14px 12px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dim)">Evidence / next verification</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" style="padding:15px 12px;border-bottom:1px solid var(--line)">SAINT interface and AI interaction</th>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Prototype demonstrated</td>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Screenshots, recorded demonstrations and documented interaction examples.</td>
+            </tr>
+            <tr>
+              <th scope="row" style="padding:15px 12px;border-bottom:1px solid var(--line)">Core system architecture</th>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Designed and represented in prototype</td>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Architecture diagrams, component descriptions and a current software inventory.</td>
+            </tr>
+            <tr>
+              <th scope="row" style="padding:15px 12px;border-bottom:1px solid var(--line)">Selected safety automation workflows</th>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Simulated</td>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Scenario demonstrations of intended logic, clearly distinguished from live sensor input or physical device control.</td>
+            </tr>
+            <tr>
+              <th scope="row" style="padding:15px 12px;border-bottom:1px solid var(--line)">Behavioural validation</th>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">User feedback collected</td>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">The supplied feedback summary reports 14,075 respondents and an average session time of 4m29s. Methodology, question wording and underlying data should be available for due diligence. This is behavioural feedback, not proof of technical performance.</td>
+            </tr>
+            <tr>
+              <th scope="row" style="padding:15px 12px;border-bottom:1px solid var(--line)">Offline operation</th>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Design objective; not yet evidenced as a completed technical test</td>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Repeatable tests documenting which functions operate without internet, test duration, local dependencies and recovery when connectivity returns.</td>
+            </tr>
+            <tr>
+              <th scope="row" style="padding:15px 12px;border-bottom:1px solid var(--line)">Physical sensors and device integration</th>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Not yet demonstrated in the supplied evidence</td>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Selected device list, integration records, live sensor readings and verified command/response tests.</td>
+            </tr>
+            <tr>
+              <th scope="row" style="padding:15px 12px;border-bottom:1px solid var(--line)">Production deployment</th>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Not yet built</td>
+              <td style="padding:15px 12px;border-bottom:1px solid var(--line)">Deployable software, installation and provisioning process, monitoring, recovery and maintenance documentation.</td>
+            </tr>
+            <tr>
+              <th scope="row" style="padding:15px 12px">Expanded care and monitoring functions</th>
+              <td style="padding:15px 12px">Future development</td>
+              <td style="padding:15px 12px">Separate engineering, integration and validation evidence for each proposed function, such as fall detection or medical-device integration.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout reveal" style="margin-top:24px">
+        <h4>How to read this evidence</h4>
+        <p>SAINT has progressed through concept development, architecture, simulation prototyping and behavioural feedback collection. The next funded stage is the engineering transition from simulation to a deployable platform integrated with selected real-world devices. A simulated demonstration can show intended workflow logic; it does not establish live hardware performance, offline resilience or safety certification.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="section section--navy">
     <div class="container">
       <div class="cta-band reveal" style="background:rgba(255,255,255,.02)">
