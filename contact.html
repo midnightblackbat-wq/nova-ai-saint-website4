@@ -19,23 +19,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
 </head>
-  <script>
-  const fixContact = () => {
-    document.querySelectorAll('a, p, div, span').forEach((el) => {
-      if (el.children.length > 0) return;
-      if (el.textContent.includes('contact@nova-ai.tech')) {
-        el.textContent = el.textContent.replaceAll('contact@nova-ai.tech', 'contact@novaaisaint.tech');
-        if (el.tagName === 'A') el.href = 'mailto:contact@novaaisaint.tech';
-      }
-      if (el.textContent.includes('deployment notes in the project README')) {
-        el.remove();
-      }
-    });
-  };
-  fixContact();
-  setTimeout(fixContact, 400);
-  </script>
-  
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
@@ -99,10 +82,8 @@
               id="contact-form"
               name="contact"
               method="POST"
-              data-netlify="true"
-              netlify-honeypot="company_website"
-              data-endpoint=""
-              data-email="contact@nova-ai.tech"
+              data-endpoint="https://contact-api.novaaisaint.tech/submit"
+              data-email="contact@novaaisaint.tech"
               novalidate>
           <input type="hidden" name="form-name" value="contact">
           <p class="hp">
@@ -186,7 +167,7 @@
 
         <div class="contact-card">
           <h4>Direct email</h4>
-          <p><a href="mailto:contact@nova-ai.tech">contact@nova-ai.tech</a></p>
+          <p><a href="mailto:contact@novaaisaint.tech">contact@novaaisaint.tech</a></p>
           <p class="xs muted" style="margin-top:10px">This address is configurable — see the deployment notes in the project README if you are hosting this site yourself.</p>
         </div>
 
@@ -305,17 +286,3 @@
 </script>
 </body>
 </html>
-
-<script>
-  document.querySelectorAll('a[href^="mailto:"]').forEach((a) => {
-    a.href = 'mailto:contact@novaaisaint.tech';
-    a.textContent = 'contact@novaaisaint.tech';
-  });
-
-  document.querySelectorAll('p').forEach((p) => {
-    if (p.textContent.includes('deployment notes in the project README')) {
-      p.remove();
-    }
-  });
-</script>
-
