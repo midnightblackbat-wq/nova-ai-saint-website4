@@ -154,9 +154,8 @@
     var submitBtn = form.querySelector('[type="submit"]');
     var submitLabel = submitBtn ? submitBtn.innerHTML : '';
 
-    /* CONFIG: set data-endpoint on the <form> to a form backend URL
-       (e.g. a Formspree endpoint) to enable server-side delivery.
-       If left empty, the form falls back to a pre-filled email draft. */
+    /* The production form submits to Nova AI's Cloudflare contact Worker.
+       The email draft is retained only as a fallback if no endpoint is configured. */
     var endpoint = (form.getAttribute('data-endpoint') || '').trim();
     var fallbackEmail = (form.getAttribute('data-email') || '').trim();
 
@@ -228,8 +227,6 @@
         message: form.elements['message'].value.trim()
       };
 
-      var isNetlify = /\.netlify\.app$/.test(window.location.hostname);
-
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.innerHTML = 'Sending…';
@@ -258,26 +255,7 @@
         return;
       }
 
-      /* 2. Netlify Forms (works automatically when hosted on Netlify) */
-      if (isNetlify) {
-        var body = new URLSearchParams();
-        body.append('form-name', form.getAttribute('name') || 'contact');
-        Object.keys(data).forEach(function (k) { body.append(k, data[k]); });
-        fetch('/', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: body.toString()
-        }).then(function (res) {
-          if (!res.ok) throw new Error('Request failed');
-          form.reset();
-          setStatus('success', 'Thank you — your enquiry has been received. We aim to respond within two business days.');
-        }).catch(function () {
-          setStatus('error', 'We could not send your message automatically. Please email ' + fallbackEmail + ' directly.');
-        }).then(restore);
-        return;
-      }
-
-      /* 3. Fallback: pre-filled email draft */
+      /* Fallback: pre-filled email draft if the endpoint is not configured. */
       var subject = '[' + (data.enquiryType || 'General enquiry') + '] Website enquiry — ' + data.name;
       var lines = [
         'Name: ' + data.name,
