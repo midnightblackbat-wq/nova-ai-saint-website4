@@ -66,8 +66,9 @@ unmatched paths and that `/assets/` is served from the site root.
 
 ## 3. Contact form — how it works
 
-The form is **functional out of the box** with zero configuration, via a graceful three-tier fallback
-implemented in `assets/js/main.js`:
+The form is connected to Nova AI's Cloudflare Worker at `https://contact-api.novaaisaint.tech/submit`, which validates submissions and sends them to the verified `contact@novaaisaint.tech` address. The frontend only displays success when the Worker confirms acceptance. If delivery fails, visitors are directed to email the address directly.
+
+The JavaScript still supports Netlify Forms and a pre-filled email fallback for alternate hosting:
 
 1. **Configured form backend** — if the `<form>` has a non-empty `data-endpoint`, the form POSTs
    JSON to that URL. This is the recommended production setup.
@@ -91,8 +92,8 @@ Pick any free form service, for example Formspree:
 
 ### To change the contact address
 
-Search for `contact@nova-ai.tech` across the project and replace it. It appears in:
-- `contact.html` (`data-email` attribute, the "Direct email" card, and the mailto link)
+The current contact address is `contact@novaaisaint.tech`. It appears in:
+- `contact.html` (form endpoint, `data-email` attribute, direct email card and mailto link)
 - `privacy.html` and `terms.html` (contact sections)
 
 ---
