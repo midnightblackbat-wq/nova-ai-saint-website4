@@ -247,6 +247,9 @@
           body: JSON.stringify(data)
         }).then(function (res) {
           if (!res.ok) throw new Error('Request failed');
+          return res.json();
+        }).then(function (result) {
+          if (!result || result.success !== true) throw new Error('Message was not accepted');
           form.reset();
           setStatus('success', 'Thank you — your enquiry has been received. We aim to respond within two business days.');
         }).catch(function () {
