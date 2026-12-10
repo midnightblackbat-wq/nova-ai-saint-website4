@@ -23,7 +23,7 @@ Production domain: **https://novaaisaint.tech/**
 | `terms.html` | Terms of use |
 | `404.html` | Not-found page |
 
-Supporting files include `robots.txt`, `sitemap.xml`, `_headers` and `_redirects`.
+Supporting files include `robots.txt`, `sitemap.xml` and `_headers`.
 
 ## Hosting and contact form
 
