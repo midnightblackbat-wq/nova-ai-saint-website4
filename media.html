@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Media | Nova AI SAINT</title>
-<meta name="description" content="SAINT is Nova AI's offline-first AI platform: Safe, Accessible, Intelligent, Natural, Technology. Local intelligence, bounded automation, safety systems and accessibility for real-world environments.">
+<meta name="description" content="Explore SAINT prototype demonstrations: a conceptual fire-protection dome, offline resilience, fall assistance, calm support and emergency evacuation, alongside the platform walkthrough and founder introduction.">
 <link rel="canonical" href="https://novaaisaint.tech/media.html">
 <meta name="theme-color" content="#070A0F">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="Nova AI">
-<meta property="og:title" content="Media | Nova AI SAINT">
-<meta property="og:description" content="Watch the SAINT walkthrough and founder introduction from Nova AI.">
+<meta property="og:title" content="SAINT in Action | Nova AI Media">
+<meta property="og:description" content="See the thinking behind SAINT through prototype demonstrations, platform walkthroughs and the founder's story.">
 <meta property="og:url" content="https://novaaisaint.tech/media.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
@@ -18,6 +18,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
+<style>
+.media-featured { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr); gap:clamp(24px,4vw,52px); align-items:center; }
+.media-video { position:relative; width:100%; aspect-ratio:9/16; max-width:390px; margin-inline:auto; overflow:hidden; border-radius:14px; background:#04060a; box-shadow:0 18px 55px rgba(0,0,0,.32); }
+.media-video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.media-video--wide { aspect-ratio:16/9; max-width:none; }
+.media-story { max-width:62ch; }
+.media-story p + p { margin-top:14px; }
+.media-card { display:flex; flex-direction:column; }
+.media-card .media-video { margin-top:18px; }
+.media-card .media-story { margin-top:20px; }
+.media-label { display:inline-flex; align-items:center; gap:8px; color:var(--accent,#8FC0FF); font-family:'JetBrains Mono',monospace; font-size:.72rem; letter-spacing:.09em; text-transform:uppercase; }
+.media-note { border:1px solid rgba(143,192,255,.2); border-radius:12px; padding:18px 20px; background:rgba(143,192,255,.045); }
+@media (max-width:760px) { .media-featured { grid-template-columns:1fr; } .media-featured .media-video { order:0; } .media-featured .media-story { order:1; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -37,10 +51,9 @@
       <a href="/technology.html">Technology</a>
       <a href="/validation.html">Validation</a>
       <a href="/about.html">About</a>
-      <a href="/media.html">Media</a>
-    <a href="/recognition.html">Recognition &amp; Support</a>
+      <a href="/recognition.html">Recognition &amp; Support</a>
       <a href="/media.html" aria-current="page">Media</a>
-    <a href="/investors.html">Investors</a>
+      <a href="/investors.html">Investors</a>
       <a href="/contact.html">Contact</a>
       <a href="https://saint.onhercules.app/" target="_blank" rel="noopener">Live Demo ↗</a>
     </nav>
@@ -52,10 +65,11 @@
     </div>
   </div>
   <div class="mobile-nav" id="mobile-nav">
-    <a href="/saint.html" aria-current="page">SAINT</a>
+    <a href="/saint.html">SAINT</a>
     <a href="/technology.html">Technology</a>
     <a href="/validation.html">Validation</a>
     <a href="/about.html">About Nova AI</a>
+    <a href="/recognition.html">Recognition &amp; Support</a>
     <a href="/media.html" aria-current="page">Media</a>
     <a href="/investors.html">Investors</a>
     <a href="/contact.html">Contact</a>
@@ -68,42 +82,129 @@
 <main id="main">
   <section class="page-hero">
     <div class="container page-hero__inner">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="/">Home</a><span>/</span><span>Media</span>
-      </nav>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Media</span></nav>
       <span class="status-chip"><span class="dot" aria-hidden="true"></span>Nova AI · Media</span>
-      <h1>See SAINT. Understand the thinking behind it.</h1>
-      <p class="lede">A growing collection of walkthroughs, introductions and updates from the development of SAINT — the offline-first AI platform being developed by Nova AI.</p>
+      <h1>See what SAINT is being built to do.</h1>
+      <p class="lede">A collection of prototype demonstrations, platform walkthroughs and the thinking behind SAINT — an offline-first AI platform being developed for real-world environments.</p>
     </div>
   </section>
+
+  <section class="section section--ink section--hairline">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Featured demonstration · 01</span>
+        <h2>A protective dome around the home.</h2>
+        <p class="lede">A different way to think about fire protection: a protective layer designed to form around the house.</p>
+      </div>
+      <article class="card reveal media-featured">
+        <div class="media-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/CZs_h5gzbVg" title="SAINT fire protection dome prototype demonstration" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="media-story">
+          <span class="media-label">Fire &amp; property protection</span>
+          <h3>Protection conceived around the whole home.</h3>
+          <p>This demonstration introduces one of SAINT's most ambitious safety concepts: a literal protective dome forming around a house during a fire-related threat.</p>
+          <p>Rather than thinking only about what happens once flames are inside a building, the concept explores protection at the level of the home itself — a visible protective boundary around the structure.</p>
+          <p>It is a simulation of the intended concept, not a claim that a certified, deployed fire-suppression system is currently installed or operating. Turning this concept into a real-world system would require engineering, hardware integration and independent safety testing.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section class="section">
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow">Featured videos</span>
-        <h2>Start here.</h2>
-        <p class="lede">The first two videos introduce the platform and the person building it.</p>
+        <span class="eyebrow">Prototype demonstrations</span>
+        <h2>Different situations. One design principle.</h2>
+        <p class="lede">SAINT is being explored across the moments when resilience, assistance and a timely response can matter most.</p>
       </div>
       <div class="grid grid--2">
-        <article class="card reveal">
-          <span class="card__num">01 · SAINT walkthrough</span>
-          <h3>Inside the SAINT prototype</h3>
-          <p>A guided walkthrough of the SAINT simulation prototype and its key ideas.</p>
-          <div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;margin-top:18px;background:#04060a;">
-            <iframe src="https://www.youtube.com/embed/BkE9u_9ns9E" title="SAINT prototype walkthrough" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <article class="card media-card reveal">
+          <span class="card__num">02 · Offline-first resilience</span>
+          <h3>When the power goes out, SAINT stays on.</h3>
+          <div class="media-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/8je_Ud7hgIc" title="SAINT power outage resilience demonstration" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="media-story">
+            <p>Real-world environments do not always have reliable electricity or connectivity. This demonstration shows SAINT continuing to operate when the power supply fails.</p>
+            <p>The point is continuity: critical assistance and local intelligence should not simply disappear because the outside infrastructure becomes unavailable. The simulation illustrates the intended resilience; production operation would depend on the final device and backup-power integration.</p>
           </div>
         </article>
-        <article class="card reveal" data-delay="1">
-          <span class="card__num">02 · Founder introduction</span>
-          <h3>Who I am, and why SAINT</h3>
-          <p>A personal introduction to the founder and the reasons behind building SAINT.</p>
-          <div style="display:flex;justify-content:center;margin-top:18px;">
-            <div style="position:relative;width:min(100%,340px);aspect-ratio:9/16;overflow:hidden;border-radius:12px;background:#04060a;">
-              <iframe src="https://www.youtube.com/embed/3GflYWmlFmc" title="Founder introduction: who I am and why SAINT" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
+
+        <article class="card media-card reveal" data-delay="1">
+          <span class="card__num">03 · Caregiving &amp; accessibility</span>
+          <h3>After a fall, a calm voice and a way to get help.</h3>
+          <div class="media-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/NwKjqEHt3lY" title="SAINT elderly fall assistance demonstration" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="media-story">
+            <p>A fall can be frightening, especially when someone is alone. In this scenario, an older woman has fallen and SAINT helps her stay calm while assistance is sought.</p>
+            <p>This is the human side of intelligent technology: not replacing people, but helping someone feel less alone in a difficult moment and supporting a path to help. The video presents a simulated assistance scenario, not a deployed medical monitoring service.</p>
+          </div>
+        </article>
+
+        <article class="card media-card reveal">
+          <span class="card__num">04 · Human support</span>
+          <h3>Helping a child through a moment of panic.</h3>
+          <div class="media-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/q_julD_59iY" title="SAINT child panic support demonstration" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="media-story">
+            <p>Not every emergency is visible from the outside. A child experiencing a panic attack may need a calm, reassuring interaction before they can explain what is happening or ask for help.</p>
+            <p>This demonstration shows SAINT offering supportive, steady interaction during that moment. It reflects an accessibility-led design goal: technology should communicate naturally and respond with care, while remaining clear that it is not a substitute for a trusted adult or professional care.</p>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-delay="1">
+          <span class="card__num">05 · Fire &amp; emergency response</span>
+          <h3>When a fire starts while the household is asleep.</h3>
+          <div class="media-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/Xj9yZnna2Uo" title="SAINT fire evacuation and authority notification demonstration" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="media-story">
+            <p>A fire during the night creates a dangerous gap between an incident beginning and the people inside becoming aware of it. This scenario shows a household asleep when a fire occurs, with SAINT initiating an evacuation response and alerting the authorities.</p>
+            <p>The demonstration brings together several intended capabilities: recognising a hazardous situation, helping occupants respond and escalating the event. These actions are shown in a simulation; real emergency notifications and evacuation controls require validated integrations and deployment approvals.</p>
           </div>
         </article>
       </div>
-      <p class="note" style="margin-top:28px;">SAINT is currently a simulation prototype. Videos demonstrate the prototype and explain the project; they are not evidence of a production deployment.</p>
+    </div>
+  </section>
+
+  <section class="section section--navy">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Start with the foundations</span>
+        <h2>The platform, and the person building it.</h2>
+        <p class="lede">Before the individual scenarios, these two videos introduce the wider idea behind SAINT and the founder's motivation for developing it.</p>
+      </div>
+      <div class="grid grid--2">
+        <article class="card media-card reveal">
+          <span class="card__num">06 · Platform walkthrough</span>
+          <h3>Inside the SAINT prototype.</h3>
+          <div class="media-video media-video--wide">
+            <iframe src="https://www.youtube-nocookie.com/embed/BkE9u_9ns9E" title="SAINT platform prototype walkthrough" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="media-story">
+            <p>A guided introduction to the SAINT simulation prototype: the platform's core ideas, the way its parts are intended to work together, and the real-world problems the architecture is being designed to address.</p>
+            <p>It is the best place to start if you want to understand the broader system before exploring the individual safety and support demonstrations.</p>
+          </div>
+        </article>
+        <article class="card media-card reveal" data-delay="1">
+          <span class="card__num">07 · Founder introduction</span>
+          <h3>Who I am, and why SAINT.</h3>
+          <div class="media-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/3GflYWmlFmc" title="Nova AI founder introduction: who I am and why SAINT" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="media-story">
+            <p>Every project begins with a reason. This introduction gives visitors a chance to meet the founder behind Nova AI and hear the personal thinking that led to SAINT.</p>
+            <p>It adds the human context behind the engineering: why the project focuses on safety, accessibility, resilience and technology intended to be useful in everyday environments.</p>
+          </div>
+        </article>
+      </div>
+      <div class="media-note" style="margin-top:30px">
+        <strong>About these demonstrations</strong>
+        <p style="margin:8px 0 0;color:var(--text-dim)">SAINT is currently a simulation prototype in pre-production development. These videos illustrate simulated scenarios, design concepts and intended behaviours. They do not represent certified safety equipment, live emergency-response infrastructure or production deployments. Real-world operation would require hardware integration, independent validation, appropriate approvals and deployment testing.</p>
+      </div>
     </div>
   </section>
 </main>
@@ -128,7 +229,7 @@
           <li><a href="/saint.html">SAINT</a></li>
           <li><a href="/technology.html">Technology</a></li>
           <li><a href="/validation.html">Validation</a></li>
-          <li><a href="/media.html">Media</a></li>
+          <li><a href="/media.html" aria-current="page">Media</a></li>
           <li><a href="/demo.html">Demo</a></li>
         </ul>
       </div>
@@ -136,8 +237,8 @@
         <h5>Company</h5>
         <ul>
           <li><a href="/about.html">About Nova AI</a></li>
-          <li><a href="/media.html" aria-current="page">Media</a>
-          <a href="/investors.html">Investors</a></li>
+          <li><a href="/recognition.html">Recognition &amp; Support</a></li>
+          <li><a href="/investors.html">Investors</a></li>
           <li><a href="/contact.html">Contact</a></li>
         </ul>
       </div>
@@ -152,10 +253,7 @@
     </div>
     <div class="footer__bottom">
       <p>© <span data-year>2026</span> Nova AI. All rights reserved. SAINT is a platform in development.</p>
-      <div class="footer__legal">
-        <a href="/privacy.html">Privacy Policy</a>
-        <a href="/terms.html">Terms of Use</a>
-      </div>
+      <div class="footer__legal"><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a></div>
     </div>
   </div>
 </footer>
