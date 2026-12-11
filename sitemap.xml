@@ -46,6 +46,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://novaaisaint.tech/ai-disclosure.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://novaaisaint.tech/terms.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
